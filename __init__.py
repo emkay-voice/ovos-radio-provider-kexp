@@ -64,4 +64,4 @@ class KEXPProvider(RadioProvider):
         slots = json.loads(self.get(PLAN))["results"]
         if not slots:
             raise ValueError("KEXP told of no shows")
-        return {"kexp": week(slots, start, end)}
+        return {"kexp": week(slots, start, end + 86400)}        # a day more: what is on once a week is always there
