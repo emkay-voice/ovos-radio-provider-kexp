@@ -1,0 +1,49 @@
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-kexp/main/icon.png' card_color='#880E4F' width='50' height='50' style='vertical-align:bottom'/> KEXP radio
+
+KEXP 90.3 FM Seattle for [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio): the station, and its shows with their hosts, a week
+ahead. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
+
+This is an alpha. It is not made or approved by KEXP.
+
+## Examples
+
+- "What is on KEXP?", "what is on KEXP tomorrow?"
+- "When is The Roadhouse on the radio?"
+- "Play KEXP"
+
+## How to use it
+
+Install it, and turn it on in the control panel under *Music → Radio → Providers*.
+
+## You turn it on yourself
+
+[KEXP's terms](https://www.kexp.org/terms-and-conditions/) give you a right to use its sites for personal, noncommercial use, and keep all other
+rights. The week's plan comes from KEXP's own open API, api.kexp.org, which needs no key.
+
+The provider is off until you have read that and turned it on. It
+
+- reads one answer from KEXP's API with the whole week, at most once a day,
+- keeps the programmes on your device, for your own use,
+- passes nothing on, and puts nothing on the net again.
+
+The sound comes straight from the station's own address. Whether all this is right for you is yours to judge. This is not legal advice.
+
+## In a browser
+
+KEXP lets other web pages read its plan, so it works in Emkay on a phone without an Emkay Home.
+
+## Languages
+
+The shows' names are KEXP's own, mostly in English. The terms are explained in Emkay's 14 languages; everything except English and Danish is machine translated.
+
+## Tags
+
+#radio #radioguide #music #emkay
+
+## Questions and ideas
+
+Ask or share an idea in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-radio-provider-kexp/issues).
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen. That is the provider. The shows and their names belong to KEXP.

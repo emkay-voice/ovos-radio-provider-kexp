@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-radio-provider-kexp"
+version = "0.1.0a1"
+description = "KEXP 90.3 FM Seattle for ovos-skill-radio: the station with its shows and hosts, a week ahead. Off until you have read KEXP's terms and turn it on."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "radio", "radio guide", "kexp", "seattle", "music", "united states", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-skill-radio>=0.1.0a7",
+    "tzdata",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-radio-provider-kexp"
+Issues = "https://github.com/emkay-voice/ovos-radio-provider-kexp/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-kexp/main/icon.png"
+
+[project.entry-points."ovos.radio.provider"]
+kexp = "ovos_radio_provider_kexp:KEXPProvider"
+
+[tool.setuptools]
+packages = ["ovos_radio_provider_kexp"]
+
+[tool.setuptools.package-dir]
+ovos_radio_provider_kexp = ""
+
+[tool.setuptools.package-data]
+ovos_radio_provider_kexp = ["*.json", "*.png", "*.svg"]
