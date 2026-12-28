@@ -2,7 +2,7 @@
 
 KEXP 90.3 FM Seattle for
 [ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio): the station, and its shows with their hosts, a week
-ahead. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
+ahead, and recordings of the last two weeks' shows. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 To ask what is on, install [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) too: the station plays without it.
 
@@ -13,6 +13,7 @@ This is an alpha. It is not made or approved by KEXP.
 - "What is on KEXP?", "what is on KEXP tomorrow?"
 - "When is The Roadhouse on the radio?"
 - "Play KEXP"
+- "Play the latest episode of The Morning Show", "play The Midday Show from yesterday". The day is Seattle's, and a host's name works too
 
 ## How to use it
 
@@ -26,6 +27,7 @@ rights. The week's plan comes from KEXP's own open API, api.kexp.org, which need
 The provider is off until you have read that and turned it on. It
 
 - reads one answer from KEXP's API with the whole week, at most once a day,
+- asks KEXP's API for the last two weeks' shows, and where the recording is, when you ask for a show that has been,
 - keeps the programmes on your device, for your own use,
 - passes nothing on, and puts nothing on the net again.
 

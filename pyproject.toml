@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-radio-provider-kexp"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "KEXP 90.3 FM Seattle for Emkay and OpenVoiceOS: the station with its shows and hosts, a week ahead. Off until you have read KEXP's terms and turn it on."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-media-provider-radio>=0.1.0a1",
+    "ovos-media-provider-radio>=0.1.0a4",
     "tzdata",
 ]
 

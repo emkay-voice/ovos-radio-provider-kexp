@@ -44,3 +44,24 @@ def test_its_stations_can_be_used():
     stations = KEXPProvider().stations("da-DK", "DK")
     assert stations and all(not fits(s) and s.url.startswith("https://") and s.site.startswith("https://") for s in stations)
     assert any(s.main for s in stations) and KEXPProvider.browser is True
+
+
+def test_recordings():
+    shows = [{"program_name": n, "host_names": h, "start_time": t} for n, h, t in (
+        ("Drive Time", ["B"], "2026-12-28T16:00:10-08:00"), ("The Morning Show", ["A"], "2026-12-28T07:01:40-08:00"),
+        ("Drive Time", ["B"], "2026-12-25T16:00:42-08:00"), ("The Morning Show", ["C"], "2026-12-25T07:00:00-08:00"))]
+    asked = []
+
+    def get(address):
+        if "/shows/" in address:
+            return json.dumps({"results": shows})
+        asked.append(address)
+        return json.dumps({"sg-url": "https://e.org/a.mp3", "sg-offset": 892})
+    p = KEXPProvider()
+    p.get = get
+    found, = p.recordings("the morning show", "en-US")
+    assert (found.title, found.url, str(found.day)) == ("The Morning Show – A", "https://e.org/a.mp3#t=592", "2026-12-28")
+    assert "timestamp=2026-12-28T15:06:40Z" in asked[0] and len(asked) == 1
+    assert [str(p.recordings("the morning show", "en-US", datetime.date(2026, 12, d))[0].day)[-2:] for d in (25, 26)] == ["25", "25"]      # or the nearest
+    assert str(p.recordings("drive time", "en-US")[0].day) == "2026-12-25"          # the one on now isn't there yet
+    assert p.recordings("genstart", "da-DK") == []
