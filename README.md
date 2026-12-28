@@ -1,7 +1,10 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-kexp/main/icon.png' card_color='#880E4F' width='50' height='50' style='vertical-align:bottom'/> KEXP radio
 
-KEXP 90.3 FM Seattle for [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio): the station, and its shows with their hosts, a week
+KEXP 90.3 FM Seattle for
+[ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio): the station, and its shows with their hosts, a week
 ahead. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
+
+To ask what is on, install [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) too: the station plays without it.
 
 This is an alpha. It is not made or approved by KEXP.
 
@@ -30,7 +33,7 @@ The sound comes straight from the station's own address. Whether all this is rig
 
 ## Without the control panel
 
-This provider is turned on in the radio skill's settings, `~/.config/mycroft/skills/ovos-skill-radio.emkay-voice/settings.json`,
+This provider is turned on in the radio's settings, `~/.config/mycroft/media_providers/radio.json`,
 by its name `kexp` in `accepted`. It has no other settings.
 
 First read [KEXP's terms](https://www.kexp.org/terms-and-conditions/) and [You turn it on yourself](#you-turn-it-on-yourself)
@@ -42,7 +45,7 @@ above. Turning it on means you have read and accept them:
 }
 ```
 
-OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep the rest. If there already is
+Make the file if it isn't there. If it is, add your line inside its `{ }` and keep the rest. If there already is
 an `accepted`, add the name to its list. Restart OpenVoiceOS afterwards. Take the name out of the list to turn it off again.
 
 ## In a browser

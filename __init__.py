@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""KEXP 90.3 FM Seattle for ovos-skill-radio: the station with its shows and their hosts, a week ahead.
+"""KEXP 90.3 FM Seattle for ovos-media-provider-radio: the station with its shows and their hosts, a week ahead.
 
 The week's plan comes from KEXP's own open API (api.kexp.org), which needs no key and which other web pages may read. KEXP's
 terms are for personal, noncommercial use, so this provider is off until the user has read them (`terms`).
@@ -22,7 +22,7 @@ import json
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from ovos_skill_radio.provider import Programme, RadioProvider, Station, fetch
+from ovos_media_provider_radio.provider import Programme, RadioProvider, Station, fetch
 
 PLAN = "https://api.kexp.org/v2/timeslots/?limit=200"
 STREAM = "https://kexp.streamguys1.com/kexp160.aac"        # as in kexp.org's own player
