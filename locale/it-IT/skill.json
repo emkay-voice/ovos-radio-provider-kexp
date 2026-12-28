@@ -1,0 +1,20 @@
+{
+ "skill_id": "ovos-radio-provider-kexp.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-radio-provider-kexp",
+ "package_name": "ovos-radio-provider-kexp",
+ "pip_spec": "ovos-radio-provider-kexp",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "KEXP",
+ "description": "KEXP, la radio musicale di Seattle, con i suoi programmi.",
+ "examples": [
+  "metti KEXP",
+  "cosa c’è su KEXP"
+ ],
+ "tags": [
+  "emkay",
+  "radio",
+  "radio guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-kexp/main/icon.png"
+}
